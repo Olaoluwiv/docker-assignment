@@ -13,14 +13,39 @@ BetzyTech Love Calculator is a simple web application that generates a random co
 ## Project Structure
 
 ```text
+## Project Structure
+
+```text
 betzytech-love-calculator/
+│
 ├── backend/
+│   ├── database.py
+│   ├── main.py
+│   ├── models.py
+│   └── schemas.py
+│
 ├── frontend/
-├── tests/
+│   ├── Dockerfile
+│   ├── app.js
+│   ├── index.html
+│   ├── nginx.conf
+│   └── style.css
+│
+├── screenshots/
+│   ├── docker-images.png
+│   ├── dockerhub-repository.png
+│   ├── docker-volumes.png
+│   ├── docker-network.png
+│   ├── docker-compose.png
+│   └── love-calculator-homepage.png
+│
+├── .dockerignore
+├── .gitignore
 ├── Dockerfile
 ├── docker-compose.yml
 ├── requirements.txt
 └── README.md
+
 ```
 
 ## Docker Hub
