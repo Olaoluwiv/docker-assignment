@@ -140,3 +140,6 @@ This project demonstrates practical experience with:
 - FastAPI backend development
 - SQLite database integration
 - Docker Hub image publishing
+- ## Application Screenshot
+
+![BetzyTech Love Calculator](screenshots/love-calculator-homepage.webp)
