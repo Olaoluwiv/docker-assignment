@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: .
+    image: betzytech-love-calculator-backend:v2
+    container_name: betzytech-love-calculator
+    ports:
+      - "8007:8000"
+    environment:
+      DATABASE_PATH: /data/love_calculator.db
+    volumes:
+      - love-calculator-data:/data
+
+  frontend:
+    build: ./frontend
+    container_name: betzytech-love-calculator-frontend
+    ports:
+      - "8086:80"
+    depends_on:
+      - backend
+
+volumes:
+  love-calculator-data:
+    external: true
