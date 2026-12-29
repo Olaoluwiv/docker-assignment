@@ -140,7 +140,7 @@ This project demonstrates practical experience with:
 - FastAPI backend development
 - SQLite database integration
 - Docker Hub image publishing
+- 
 - ## Application Screenshot
-## Application Screenshot
+<img width="1281" height="643" alt="image" src="https://github.com/user-attachments/assets/0581a3d8-8e3a-476a-880d-066f481b552f" />
 
-![BetzyTech Love Calculator](screenshots/love-calculator-homepage.png)
