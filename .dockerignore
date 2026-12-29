@@ -4,3 +4,5 @@ __pycache__/
 *.db
 .git/
 .pytest_cache/
+*.swp
+.env
