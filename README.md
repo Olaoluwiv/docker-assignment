@@ -141,5 +141,6 @@ This project demonstrates practical experience with:
 - SQLite database integration
 - Docker Hub image publishing
 - ## Application Screenshot
+## Application Screenshot
 
-![BetzyTech Love Calculator](screenshots/love-calculator-homepage.webp)
+![BetzyTech Love Calculator](screenshots/love-calculator-homepage.png)
